@@ -1,0 +1,3 @@
+kind,asset_id,name,borrower,due_date
+Laptop,L2,Dell,,
+Laptop,L1,Dell,Asha,2026-12-07
