@@ -33,7 +33,7 @@ def find_item(items, asset_id):
 def search_items(items, text):
     """return a list of items whose name or borrower contains the text."""
     text = text.lower()
-    return [i for i in view_items()
+    return [i for i in items.values()
             if text in i.name.lower() or text in (i.borrower or "").lower()]
 
 
