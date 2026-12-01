@@ -27,7 +27,7 @@ class TestModels(unittest.TestCase):
         laptop.return_item()
         self.assertIsNone(laptop.borrower)
 
-    def test_04_boundary_day_after_due_is_overdue(self):
+    def test_04_boundary_on_due_date_not_overdue(self):
         cam = Camera("C1", "Canon")
         cam.lend("Ben", TODAY)
         self.assertFalse(cam.is_overdue(date(2026, 12, 4)))
@@ -74,7 +74,7 @@ class TestStorageAndSearch(unittest.TestCase):
 
     def test_12_load_skips_corrupt_row(self):
         with open(self.path, "w") as f:
-            f.write("kind,assert_id,name,borrower,due_date\n"
+            f.write("kind,asset_id,name,borrower,due_date\n"
                     "Toaster,T1,Bad,,\n"
                     "Laptop,L1, Dell,,\n")
         self.assertEqual(list(load_items(self.path)), ["L1"])
