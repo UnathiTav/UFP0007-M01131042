@@ -33,7 +33,7 @@ def find_item(items, asset_id):
 def search_items(items, text):
     """return a list of items whose name or borrower contains the text."""
     text = text.lower()
-    return [i for i in view.values()
+    return [i for i in view_items()
             if text in i.name.lower() or text in (i.borrower or "").lower()]
 
 
@@ -71,7 +71,7 @@ def lend_item(items):
     try:
         item.lend(get_text("Borrower name: "), date.today())
         print (f"Lent. Due back {item.due_date}.")
-    except VlaueError as err:
+    except ValueError as err:
         print("Error:", err)
 
 
