@@ -21,7 +21,7 @@ class TestModels(unittest.TestCase):
                    Camera("X", "n").loan_period_days()]
         self.assertEqual(periods, [7, 14, 3])
 
-    def text_03_normal_return_clears_loan(self):
+    def test_03_normal_return_clears_loan(self):
         laptop = Laptop("L1", "Dell")
         laptop.lend("Asha", TODAY)
         laptop.return_item()
