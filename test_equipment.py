@@ -29,12 +29,12 @@ class TestModels(unittest.TestCase):
 
     def test_04_boundary_on_due_date_not_overdue(self):
         cam = Camera("C1", "Canon")
-        cam.lend("Ben", TODAY)
+        cam.lend("Mike", TODAY)
         self.assertFalse(cam.is_overdue(date(2026, 12, 4)))
 
     def test_05_boundary_day_after_due_is_overdue(self):
         cam = Camera("C1", "Canon")
-        cam.lend("Ben", TODAY)
+        cam.lend("Mike", TODAY)
         self.assertTrue(cam.is_overdue(date(2026, 12, 5)))
 
     def test_06_invalid_empty_borrower(self):
@@ -45,7 +45,7 @@ class TestModels(unittest.TestCase):
         laptop = Laptop("L1", "Dell")
         laptop.lend("Asha", TODAY)
         with self.assertRaises(ValueError):
-            laptop.lend("Ben", TODAY)
+            laptop.lend("Mike", TODAY)
 
     def test_08_invalid_empty_name(self):
         with self.assertRaises(ValueError):
