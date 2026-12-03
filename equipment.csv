@@ -1,3 +1,7 @@
 kind,asset_id,name,borrower,due_date
 Laptop,L2,Dell,Asha,2026-12-08
 Laptop,L1,Dell,Asha,2026-12-07
+Laptop,L5,Asha,,
+Laptop,L3,Oppio,,
+Laptop,L4,Isa,,
+Laptop,L6,Liam,,
