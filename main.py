@@ -134,6 +134,7 @@ def main():
             print("Saved. Goodbye!")
             break
         actions[choice](items)
+        save_items(items, DATA_FILE)
 
 
 if __name__ == "__main__":
