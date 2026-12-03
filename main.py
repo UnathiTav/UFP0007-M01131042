@@ -119,7 +119,7 @@ MENU = """
 1) Add item      5) Lend item
 2) View all      6) Return item
 3) Search        7) Show overdue
-4) Rename item   8) Save and exit"""
+4) Update item   8) Save and exit"""
 
 
 def main():
